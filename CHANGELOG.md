@@ -10,11 +10,16 @@
 
 ## Version History
 
+### Pending Release
+
+### v1.17.0
+
+- :arrow_up: Update `@tak-ps/node-safeurl` to v1.11.0 - guards the connect address against DNS rebinding and drops credential headers on a cross-origin redirect
+- :rocket: Pass the tag name to the release workflow through the environment & add a `.dockerignore`
+
 ### v1.16.0
 
 - :arrow_up: Update Core Dependencies
-
-### Pending Release
 
 ### v1.15.0 - 2026-11-17
 
@@ -102,4 +107,3 @@
 ### v1.0.0
 
 - :rocket: Initial Approach
-

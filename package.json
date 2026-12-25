@@ -22,7 +22,7 @@
     },
     "dependencies": {
         "@sinclair/typebox": "^0.34.52",
-        "@tak-ps/etl": "^11.3.1",
+        "@tak-ps/etl": "^11.5.1",
         "@tak-ps/node-cot": "^14.59.0"
     }
 }
